@@ -1,0 +1,5 @@
+Nome completo: Augusto Seabra
+Contato: https://skti-dev.github.io/portfolio-vue-3/sobre#contato
+GitHub: https://github.com/skti-dev
+Formação: FIAP: Sistemas para Internet
+Experiência profissional: 7 anos como desenvolvedor Full Stack com foco principal em front-end
