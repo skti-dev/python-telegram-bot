@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/a0b415fa-ff0d-46ab-8cfb-e27da9974440)
+
+
 # Python Telegram Bot
 
 Este é um bot simples desenvolvido para responder perguntas sobre mim (Augusto). O chatbot utiliza a biblioteca Langchain e a API Groq para fornecer respostas baseadas em uma base de conhecimento, caso não gere uma resposta, existe uma contingência para buscar a informação solicitada na web com a API do SerpApi
