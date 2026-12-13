@@ -1,3 +1,9 @@
 python-telegram-bot
 groq
 langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
+requests
