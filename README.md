@@ -52,7 +52,7 @@ Envie `/start` ao seu bot no Telegram. Ele roda em modo *polling* até ser inter
 |---|---|
 | `python main.py` | Inicia o bot |
 
-Para usar o seu conteúdo, substitua o texto de `base_de_conhecimento.txt` e apague a pasta `chroma_db/`, que guarda o índice do texto anterior. Para usar um PDF, ajuste `file_path` em `main.py`.
+Para usar o seu conteúdo, substitua o texto de `base_de_conhecimento.txt`. O índice vetorial é criado em `chroma_db/` ao iniciar o bot (a pasta fica fora do git); apague-a ao trocar o texto para não misturar com o índice anterior. Para usar um PDF, ajuste `file_path` em `main.py`.
 
 ## Configuração
 
@@ -79,7 +79,7 @@ cp .env.example .env
 main.py                    # bot, busca na base e chamadas às APIs
 config.py                  # leitura e validação das variáveis
 base_de_conhecimento.txt   # conteúdo consultado
-chroma_db/                 # índice vetorial
+chroma_db/                 # índice vetorial (gerado ao rodar, fora do git)
 ```
 
 ## Licença
